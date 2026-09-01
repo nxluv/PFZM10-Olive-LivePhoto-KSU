@@ -1,0 +1,7 @@
+* text=auto
+*.sh text eol=lf
+module.prop text eol=lf
+skip_mount text eol=lf
+*.zip binary
+*.protobuf binary
+module/config/oplus_camera_config binary

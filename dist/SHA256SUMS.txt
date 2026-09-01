@@ -1,0 +1,2 @@
+210c306edf9d46deb1a9698bcad3188403ffdfe861f7d3ab1c90f1c13aefde3d *PFZM10-Olive-LivePhoto-v0.3.1-KSU.zip
+e2c7b55ba1331260089043d60d3990775eff8e2d4380a5820c20b25792df38ec *PFZM10-Olive-LivePhoto-v0.3.1-KSU-AutoInstaller.zip

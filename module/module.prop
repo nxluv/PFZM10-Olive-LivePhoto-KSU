@@ -1,0 +1,6 @@
+id=pfzm10_olive_livephoto
+name=PFZM10 官方相机实况解锁（KernelSU）
+version=v0.3.1-ksu1
+versionCode=4
+author=OpenAI Codex
+description=PFZM10_16.0.0.202(CN01) 专用 KernelSU 模块：恢复 OPlus Camera 6.020.326 的 OLive、48 kHz AAC 与 APS 封面链路，并修复 MT6895 实况视频 NV12/NV21 色度对调。
