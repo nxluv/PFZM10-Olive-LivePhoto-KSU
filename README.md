@@ -6,9 +6,9 @@
 
 ## 下载
 
-- [下载 Windows 一键安装包](https://github.com/nxlrxxzhan-web/PFZM10-Olive-LivePhoto-KSU/releases/latest/download/PFZM10-Olive-LivePhoto-v0.3.1-KSU-AutoInstaller.zip)
-- [下载 KernelSU 模块 ZIP](https://github.com/nxlrxxzhan-web/PFZM10-Olive-LivePhoto-KSU/releases/latest/download/PFZM10-Olive-LivePhoto-v0.3.1-KSU.zip)
-- [查看最新 Release](https://github.com/nxlrxxzhan-web/PFZM10-Olive-LivePhoto-KSU/releases/latest)
+- [下载 Windows 一键安装包](https://github.com/nxluv/PFZM10-Olive-LivePhoto-KSU/releases/latest/download/PFZM10-Olive-LivePhoto-v0.3.1-KSU-AutoInstaller.zip)
+- [下载 KernelSU 模块 ZIP](https://github.com/nxluv/PFZM10-Olive-LivePhoto-KSU/releases/latest/download/PFZM10-Olive-LivePhoto-v0.3.1-KSU.zip)
+- [查看最新 Release](https://github.com/nxluv/PFZM10-Olive-LivePhoto-KSU/releases/latest)
 
 第一次使用建议下载一键安装包，并按[完整安装教程](INSTALL.md)操作。
 

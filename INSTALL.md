@@ -11,7 +11,7 @@
 
 ### 操作步骤
 
-1. 从 [GitHub Releases](https://github.com/nxlrxxzhan-web/PFZM10-Olive-LivePhoto-KSU/releases/latest) 下载 `PFZM10-Olive-LivePhoto-v0.3.1-KSU-AutoInstaller.zip`。
+1. 从 [GitHub Releases](https://github.com/nxluv/PFZM10-Olive-LivePhoto-KSU/releases/latest) 下载 `PFZM10-Olive-LivePhoto-v0.3.1-KSU-AutoInstaller.zip`。
 2. 完整解压 ZIP，不能直接在压缩包预览窗口中运行脚本。
 3. 双击 `Install-PFZM10-Olive-KSU.cmd`。
 4. 安装器只接受一台设备，并自动完成：
