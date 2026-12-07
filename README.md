@@ -1,3 +1,8 @@
+> [!WARNING]
+> **AI 的能力不等于你的技术能力。若无法独立理解、验证代码及处理故障，请勿贸然使用 AI 进行系统级开发，更不要借助 AI 干扰专业开发者的工作。**
+>
+> **本项目完全由 AI 开发，人类仅提供思路与需求，并配合完成设备实测及部分验证。**
+
 # PFZM10 OLive LivePhoto for KernelSU
 
 面向 OPPO Reno8 Pro+（PFZM10）指定 ColorOS 16 固件的 KernelSU 原生模块，用于启用官方相机已有的 OLive 实况照片链路，并修复实况视频 NV12/NV21 色度顺序错误。
